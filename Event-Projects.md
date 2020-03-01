@@ -1,0 +1,1 @@
+As projects get started and created, we will add a convenient list of references to them here! Make sure to brainstorm ideas and [open issues](https://github.com/chircollab/chircollab20/issues) for potential projects you are interested in pursuing.
