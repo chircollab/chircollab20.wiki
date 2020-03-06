@@ -9,5 +9,9 @@ If you drive, there is a (paid, I'm pretty sure) parking lot at 5501 S Ellis Ave
 
 Update: You can also park on Ellis near the venue itself, south of 57th St. There is a ParkChicago app you can download to pay for parking that will be listed on the signs near the venue (parking is also potentially free within certain hours).
 
+# Lodging
+
+The closest hotels are the [Hyde Park Hyatt](https://www.hyatt.com/en-US/hotel/illinois/hyatt-place-chicago-south-university-medical-center/chizu) and the [Sophy Hotel](https://sophyhotel.com/). We've also had individuals stay at AirBnbs in the area. You may wish to find an AirBnb in Hyde Park proper (north/east of the venue) for ease of getting around.
+
 # Getting around
 I generally trust the Google Maps app as a relatively sure way of taking public transit around, but again, since it's cold, it might be easier to do a rideshare to go where you need to go. 
