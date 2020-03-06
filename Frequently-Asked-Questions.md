@@ -16,7 +16,7 @@
 * **This is my first R event ever and I'm a little nervous. What can I do to prepare for this event?**
 * Take some time to read over folks' bios in the #collab-chi20-community channel in Slack and do some research on who's attending. We encourage you to say hello to our mentors and ask thoughtful questions of fellow attendees - you can brainstorm things to say ahead of time if that helps you out. Also feel free to read over some of the issues in our [event repo](https://github.com/chircollab/chircollab20/issues), and think about how you want to participate or engage at this event. You might set a goal of contributing one thing, or talking to three new people, and see if you can achieve that. I find that going in with a plan is always helpful. 
 
-* **How can someone who is new-ish to R participate and add value? **
+* **How can someone who is new-ish to R participate and add value?**
 * By asking lots of questions and not being afraid to dive in! Those of us who have been using R a while, often forget the things that people trip up on at the start, and opening our eyes to that is a huge part of the value you bring to this event.
 * You also are the best person in the room to say “hey, this documentation doesn’t really work for me - is there a way to make it better” - and that’s what we want at an event like this!
 * Finally, don’t be afraid to share your learnings in a blog post or recap of the event - that’s often a great way to share your perspective and help other folks who also consider themselves new to R out! A great example of this is at this link: https://www.thinkingondata.com/my-experience-at-r-unconference-chicago-2019/
