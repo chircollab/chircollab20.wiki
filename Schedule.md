@@ -16,5 +16,6 @@ This day is intended to be flexible project work time/social time. Do what feels
 
 * **10:00am-10:30am** Virtual project stand up, flex time to switch projects 
 * **10:30-2pm** Flexible work time. BoF rooms open at noon. 
+* **2:00pm-3:00pm** Presentation prep
 * **3:00-3:30pm** Report out on projects (show the README for your package or issues that have been closed), concluding remarks by organizers 
 * **4-5:30pm** Open rooms for socialization and discussion
